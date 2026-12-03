@@ -594,6 +594,26 @@ entries:
   zaakbrug:
   - apiVersion: v2
     appVersion: 1.27.3
+    created: "2026-12-03T13:39:02.057227898Z"
+    dependencies:
+    - name: ff-common
+      repository: https://frankframework.github.io/charts/
+      version: ~0.2.1
+    - alias: staging
+      condition: staging.enabled
+      name: openzaak
+      repository: https://maykinmedia.github.io/charts/
+      version: 1.1.1
+    description: A Helm chart for running ZaakBrug on Kubernetes
+    digest: b653f6fe9ec2aebf75a84ba290f56828f1e02e89dbafff5b259d325c300077cc
+    icon: https://raw.githubusercontent.com/wearefrank/charts/master/charts/zaakbrug/icon.png
+    name: zaakbrug
+    type: application
+    urls:
+    - https://github.com/wearefrank/charts/releases/download/zaakbrug-2.3.39/zaakbrug-2.3.39.tgz
+    version: 2.3.39
+  - apiVersion: v2
+    appVersion: 1.27.3
     created: "2026-11-19T12:44:04.357278051Z"
     dependencies:
     - name: ff-common
@@ -3212,4 +3232,4 @@ entries:
     urls:
     - https://github.com/wearefrank/charts/releases/download/zaakbrug-2.0.0/zaakbrug-2.0.0.tgz
     version: 2.0.0
-generated: "2026-11-19T12:44:04.357595198Z"
+generated: "2026-12-03T13:39:02.05746135Z"
