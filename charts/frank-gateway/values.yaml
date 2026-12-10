@@ -37,7 +37,7 @@ frankgateway:
           size: 1m
         - name: jwt-client-cache
           size: 1m
-        - name: private-key-jwt-client-cache
+        - name: jwks-auth-cache
           size: 1m
         - name: merge-config
           size: 1m
@@ -114,12 +114,7 @@ frankgateway:
           configMap:
             name: ""
             mounts: []
-        - name: private-key-jwt-client
-          attrs: {}
-          configMap:
-            name: ""
-            mounts: []
-        - name: jwks-publisher
+        - name: jwks-auth
           attrs: {}
           configMap:
             name: ""
@@ -221,8 +216,7 @@ frankgateway:
       - soap-action-router
       - openid-connect-client
       - fsc
-      - private-key-jwt-client
-      - jwks-publisher
+      - jwks-auth
       #- gm                       # priority: -43
       #- aws-lambda               # priority: -1899
       #- azure-functions          # priority: -1900
